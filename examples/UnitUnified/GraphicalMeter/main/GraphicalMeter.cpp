@@ -32,7 +32,7 @@
 #include <vector>
 #include <wiring/m5_unit_unified_wiring.hpp>  // Board-aware connection helpers (include last)
 
-//#define OUTPUT_DEBUG
+// #define OUTPUT_DEBUG
 
 // *************************************************************
 // Choose one define symbol to match the unit you are using
